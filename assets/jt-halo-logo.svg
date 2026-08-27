@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">JT Halo Healthcare Logo</title>
+  <desc id="desc">A blue protective hand emblem with a gold halo and sunburst above the JT Halo Healthcare wordmark.</desc>
+  <defs>
+    <linearGradient id="navyBlue" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0a2d80"/>
+      <stop offset="0.52" stop-color="#0a66cf"/>
+      <stop offset="1" stop-color="#06175b"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#18c7ff"/>
+      <stop offset="0.54" stop-color="#0a7be6"/>
+      <stop offset="1" stop-color="#07327e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff4a8"/>
+      <stop offset="0.38" stop-color="#ffc928"/>
+      <stop offset="0.72" stop-color="#d99400"/>
+      <stop offset="1" stop-color="#8f5c00"/>
+    </linearGradient>
+    <radialGradient id="softGlow" cx="50%" cy="44%" r="42%">
+      <stop offset="0" stop-color="#ffdb47" stop-opacity="0.55"/>
+      <stop offset="0.62" stop-color="#ffdb47" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffdb47" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="markShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#06175b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#markShadow)">
+    <ellipse cx="600" cy="252" rx="288" ry="206" fill="url(#softGlow)"/>
+
+    <g fill="url(#gold)" opacity="0.96">
+      <path d="M600 65 630 207h-60z"/>
+      <path d="M418 112 514 218l-52 30z"/>
+      <path d="M782 112 738 248l-52-30z"/>
+      <path d="M296 248 472 279l-22 55z"/>
+      <path d="M904 248 750 334l-22-55z"/>
+      <path d="M493 83 553 215l-35 11z" opacity="0.72"/>
+      <path d="M707 83 682 226l-35-11z" opacity="0.72"/>
+      <path d="M360 178 496 246l-34 31z" opacity="0.68"/>
+      <path d="M840 178 738 277l-34-31z" opacity="0.68"/>
+    </g>
+
+    <path d="M313 314c68 32 132 89 197 173 29 38 58 81 90 129 32-48 61-91 90-129 65-84 129-141 197-173-4 83-35 158-94 222-46 50-105 89-175 119l-18 79-18-79c-70-30-129-69-175-119-59-64-90-139-94-222z" fill="url(#navyBlue)"/>
+    <path d="M380 337c70 44 128 104 174 180 18 30 33 63 46 99 13-36 28-69 46-99 46-76 104-136 174-180-23 83-76 155-156 215-28 21-58 39-90 54l-30 93-30-93c-32-15-62-33-90-54-80-60-133-132-156-215z" fill="url(#cyanBlue)"/>
+    <path d="M330 326c84 42 158 108 222 198 18 26 34 54 48 82 14-28 30-56 48-82 64-90 138-156 222-198" fill="none" stroke="#ffffff" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <ellipse cx="600" cy="224" rx="244" ry="72" fill="#082565"/>
+    <ellipse cx="600" cy="213" rx="260" ry="76" fill="none" stroke="url(#gold)" stroke-width="34"/>
+    <ellipse cx="600" cy="213" rx="260" ry="76" fill="none" stroke="#fff2a6" stroke-width="9"/>
+    <ellipse cx="600" cy="231" rx="244" ry="57" fill="none" stroke="#6d4700" stroke-width="10" opacity="0.55"/>
+
+    <text x="600" y="390" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="214" font-weight="700" fill="#ffffff" stroke="#0a2d80" stroke-width="8" paint-order="stroke fill">JT</text>
+  </g>
+
+  <text x="600" y="792" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="170" font-weight="700" fill="#081f68">JT Halo</text>
+
+  <g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-width="7">
+    <path d="M234 842h146"/>
+    <path d="M820 842h146"/>
+  </g>
+  <text x="600" y="862" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="13" fill="#d99a00">HEALTHCARE</text>
+</svg>

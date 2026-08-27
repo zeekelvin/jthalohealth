@@ -1,10 +1,10 @@
-# JTHalo Healthcare — Website
+# JT Halo Healthcare — Website
 
-Marketing site for JTHalo Healthcare, a behavioral / mental health practice.
+Marketing site for JT Halo Healthcare, a behavioral / mental health practice.
 Static HTML/CSS/JS, deployed on Vercel.
 
 - **Live:** https://jthalohomecare.vercel.app
-- **Design:** deep forest green + gold "halo" arc motif. Fraunces / Karla / IBM Plex Mono via Google Fonts.
+- **Design:** brand navy + gold, from the client logo (assets/jthaloh.png). Fraunces / Karla / IBM Plex Mono via Google Fonts.
 
 ## Structure
 
