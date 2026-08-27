@@ -3,7 +3,9 @@
 Marketing site for JT Halo Healthcare, a behavioral / mental health practice.
 Static HTML/CSS/JS, deployed on Vercel.
 
-- **Live:** https://jthalohomecare.vercel.app
+- **Production:** <https://jthalohealthcare.com> (+ www) — Cloudflare Worker `jthalohealth`
+- **Staging:** <https://staging.jthalohealthcare.com> — Worker `jthalohealth-staging`
+- **Legacy preview:** <https://jthalohomecare.vercel.app>
 - **Design:** brand navy + gold, from the client logo (assets/jthaloh.png). Fraunces / Karla / IBM Plex Mono via Google Fonts.
 
 ## Structure
@@ -23,11 +25,15 @@ js/site.js            Nav, FAQ accordion, stats counter
 vercel.json           Clean URLs (/about instead of /about.html)
 ```
 
-## Deploy
+## Deploy (CI pipeline)
 
-Pushes to `main` auto-deploy to production once the Vercel project is
-connected to this repo (Vercel dashboard → Project → Settings → Git).
-Manual deploy: `npx vercel --prod` from the repo root.
+Push to `main` → GitHub Actions deploys **staging** automatically, then
+pauses on the protected `production` environment. Approve the run in the
+Actions tab to deploy **production** (jthalohealthcare.com + www).
+
+Secrets required in the repo: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
+Config lives in `wrangler.jsonc`; `.assetsignore` keeps repo files out of
+the served assets. Vercel also still auto-deploys `main` as a legacy preview.
 
 ## Pending client content
 
