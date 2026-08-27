@@ -1,0 +1,15 @@
+.git/
+.github/
+.claude/
+.playwright-mcp/
+.wrangler/
+node_modules/
+README.md
+wrangler.jsonc
+vercel.json
+package.json
+package-lock.json
+.gitignore
+.assetsignore
+assets/jthalo.png
+assets/jthaloh.png

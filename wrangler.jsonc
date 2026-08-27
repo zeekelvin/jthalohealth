@@ -1,0 +1,34 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jthalohealth",
+  "compatibility_date": "2026-08-01",
+  "account_id": "f4826ca97480f5ee98b1c44f92e75dc7",
+  // Static site: no Worker script, assets only. html_handling serves
+  // clean URLs (/about -> about.html), matching the Vercel behavior.
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "env": {
+    "staging": {
+      "name": "jthalohealth-staging",
+      "assets": {
+        "directory": ".",
+        "html_handling": "auto-trailing-slash",
+        "not_found_handling": "404-page"
+      }
+    },
+    "production": {
+      "name": "jthalohealth",
+      // routes for the custom domain are added once the zone on this
+      // account is confirmed (wrangler deploy attaches it):
+      // "routes": [{ "pattern": "example.com", "custom_domain": true }]
+      "assets": {
+        "directory": ".",
+        "html_handling": "auto-trailing-slash",
+        "not_found_handling": "404-page"
+      }
+    }
+  }
+}
