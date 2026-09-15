@@ -4,18 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact JT Halo Healthcare</title>
-<meta name="description" content="Book an appointment, call, or send a message. JT Halo Healthcare is not a crisis service &mdash; in an emergency call or text 988.">
+<meta name="description" content="Book an appointment, call, or send a message. JT Halo Healthcare is not a crisis service. In an emergency, call or text 988.">
 <meta name="theme-color" content="#16326F">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:title" content="Contact JT Halo Healthcare">
-<meta property="og:description" content="Book an appointment, call, or send a message. JT Halo Healthcare is not a crisis service &mdash; in an emergency call or text 988.">
+<meta property="og:description" content="Book an appointment, call, or send a message. JT Halo Healthcare is not a crisis service. In an emergency, call or text 988.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://jthalohealthcare.com/assets/og.png">
+<link rel="canonical" href="https://jthalohealthcare.com/contact">
+<meta property="og:url" content="https://jthalohealthcare.com/contact">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Karla:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/styles.css">
 </head>
@@ -36,7 +38,7 @@
 </header>
 <main id="main">
 <section class="page-hero"><div class="wrap head">
-<span class="eyebrow">Contact</span><h1>Reach us &mdash; we answer.</h1>
+<span class="eyebrow">Contact</span><h1>Reach us. We answer.</h1>
 </div>
 <div class="wrap"><div class="callout urgent" style="max-width:760px">
 <p><strong>If this is an emergency, do not use this page.</strong> Call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline), call <strong>911</strong>, or go to your nearest emergency department.</p>
@@ -45,17 +47,17 @@
 <section class="section-sm"><div class="wrap contact-grid">
 <div>
 <span class="eyebrow">Book directly</span><h2 style="font-size:1.6rem">Fastest route.</h2>
-<p style="color:var(--muted);margin-top:14px">[Replace this button with your scheduling link once it's live.]</p>
+<div class="btn-row" style="margin-top:18px"><a class="btn btn-primary" href="tel:+17816046914">Schedule an appointment</a></div>
 <dl class="contact-list">
-<div><dt>Phone</dt><dd><a href="tel:+16179978216">(617) 997-8216</a><br><span style="font-size:.88rem;color:var(--muted)">[Monday&ndash;Friday, 9am&ndash;5pm]</span></dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+17816046914">(781) 604-6914</a></dd></div>
 <div><dt>Email</dt><dd><a href="mailto:info@jthalohealthcare.com">info@jthalohealthcare.com</a></dd></div>
 <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/jthalohealthcare" rel="noopener">@jthalohealthcare</a></dd></div>
 <div><dt>Office</dt><dd>Boston, MA</dd></div>
 <div><dt>Response time</dt><dd>Within one business day</dd></div>
-<div><dt>Referrals</dt><dd>Referring a patient? Send records to [fax or secure email].</dd></div>
+<div><dt>Referrals</dt><dd>Referring a patient? Email <a href="mailto:info@jthalohealthcare.com">info@jthalohealthcare.com</a> or call <a href="tel:+17816046914">(781) 604-6914</a> to arrange a secure records transfer.</dd></div>
 </dl>
 </div>
-<form class="contact" method="POST" action="#">
+<form class="contact" id="contactForm" method="post" action="mailto:info@jthalohealthcare.com" enctype="text/plain">
 <h2 style="font-size:1.5rem;margin-bottom:24px">Send a message</h2>
 <div class="field"><label for="name">Full name</label><input type="text" id="name" name="name" required autocomplete="name"></div>
 <div class="field-row">
@@ -68,7 +70,8 @@
 </div>
 <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
 <button class="btn btn-primary" type="submit">Send message</button>
-<p class="form-note">Please don't include symptoms, diagnoses, medical history or insurance ID numbers &mdash; this form isn't a secure medical record. Share only what's needed to reach you, and we'll take the clinical details at your visit. This form is not for emergencies and is not a substitute for medical advice.</p>
+<p class="form-status" id="formStatus" role="status" tabindex="-1" hidden>Your email app should open with this message ready to send. If it didn't, email us directly at <a href="mailto:info@jthalohealthcare.com">info@jthalohealthcare.com</a>.</p>
+<p class="form-note">Please don't include symptoms, diagnoses, medical history or insurance ID numbers. This form isn't a secure medical record. Share only what's needed to reach you, and we'll take the clinical details at your visit. This form is not for emergencies and is not a substitute for medical advice.</p>
 </form>
 </div></section>
 </main>
@@ -77,7 +80,7 @@
     <div class="f-grid">
       <div>
         <a class="f-brand" href="/"><img class="mark" src="/assets/logo-emblem.webp" alt=""> JT Halo Healthcare</a>
-        <p class="f-about">Compassionate behavioral health care for adults &mdash; evidence-based treatment in a calm, judgment-free space, in person and by telehealth.</p>
+        <p class="f-about">Compassionate behavioral health care for adults: evidence-based treatment in a calm, judgment-free space, in person and by telehealth.</p>
         <div class="btn-row" style="margin-top:24px"><a class="btn btn-halo btn-sm" href="/contact">Book appointment</a></div>
       </div>
       <div>
@@ -86,12 +89,12 @@
       </div>
       <div>
         <h4>Contact</h4>
-        <ul class="f-links"><li><a href="tel:+16179978216">(617) 997-8216</a></li><li><a href="mailto:info@jthalohealthcare.com">info@jthalohealthcare.com</a></li><li><a href="https://www.instagram.com/jthalohealthcare" rel="noopener">@jthalohealthcare</a></li><li>Boston, MA</li></ul>
+        <ul class="f-links"><li><a href="tel:+17816046914">(781) 604-6914</a></li><li><a href="mailto:info@jthalohealthcare.com">info@jthalohealthcare.com</a></li><li><a href="https://www.instagram.com/jthalohealthcare" rel="noopener">@jthalohealthcare</a></li><li>Boston, MA</li></ul>
       </div>
     </div>
     <div class="crisis"><strong>If this is an emergency:</strong> JT Halo Healthcare is not a crisis service. Call or text 988 (Suicide &amp; Crisis Lifeline), call 911, or go to your nearest emergency department.</div>
     <div class="f-bottom">
-      <span>&copy; 2026 [Legal Entity Name]. All rights reserved.</span>
+      <div class="f-legal"><span>&copy; 2026 JT Halo Healthcare. All rights reserved.</span><span class="f-powered">Powered by Zagaprime Technologies</span></div>
       <ul><li><a href="/privacy">Privacy</a></li><li><a href="/terms">Terms</a></li><li><a href="/accessibility">Accessibility</a></li><li><a href="/disclaimer">Disclaimer</a></li></ul>
     </div>
   </div>
